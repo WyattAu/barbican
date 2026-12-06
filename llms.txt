@@ -1,0 +1,14 @@
+# barbican
+
+> Authentication and authorization middleware for Axum: extractors, role-based guards, and public path bypass. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [barbican](https://docs.rs/barbican): v0.2.4, Authentication and authorization middleware for Axum: extractors, role-based guards, and public path bypass
+
+## Docs
+
+- [barbican site](https://barbican.wyattau.com/)
+- [Source](https://github.com/WyattAu/barbican)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)
