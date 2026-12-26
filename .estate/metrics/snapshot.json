@@ -1,0 +1,287 @@
+{
+  "data": {
+    "collected_at": "2026-12-26T21:06:15Z",
+    "commit": "a4ec24f",
+    "families": {
+      "bench": {
+        "data": {
+          "dir": "/home/wyatt/dev/src/github.com/WyattAu/barbican/target/criterion",
+          "source": "target/criterion (existing bench output)",
+          "status": "no-benches"
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.bench",
+        "updated_at": "2026-12-26T21:06:15Z",
+        "ver": 1
+      },
+      "cargo": {
+        "data": {
+          "crate": "barbican",
+          "downloads": 2157,
+          "downloads_recent": 2050,
+          "source": "https://crates.io/crates/barbican",
+          "status": "ok",
+          "version_local": "0.2.4",
+          "version_published": "0.2.4",
+          "workspace_crates": 1
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.cargo",
+        "updated_at": "2026-12-26T21:06:10Z",
+        "ver": 1
+      },
+      "ci": {
+        "data": {
+          "last_failure": {
+            "at": "2026-12-25T07:37:11Z",
+            "workflow": "CI"
+          },
+          "pass_rate": 0.571,
+          "repo": "WyattAu/barbican",
+          "runs_completed": 42,
+          "runs_success": 24,
+          "source": "https://github.com/WyattAu/barbican/actions",
+          "status": "ok",
+          "window_days": 30
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.ci",
+        "updated_at": "2026-12-26T21:06:12Z",
+        "ver": 1
+      },
+      "code": {
+        "data": {
+          "edition": "2024",
+          "features": 3,
+          "files": 8,
+          "lines": 858,
+          "msrv": "1.85",
+          "source": "source scan + Cargo.toml",
+          "status": "ok",
+          "unsafe_blocks": 1,
+          "unwrap_expect": 0
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.code",
+        "updated_at": "2026-12-26T21:06:14Z",
+        "ver": 1
+      },
+      "competitors": {
+        "data": {
+          "rows": [
+            {
+              "crate": "barbican",
+              "direct_deps": 7,
+              "downloads": 2157,
+              "github": "WyattAu/barbican",
+              "license": "MIT",
+              "msrv": "n/a",
+              "no_std_support": false,
+              "open_issues": 4,
+              "stars": 0,
+              "version": "0.2.4",
+              "wasm_support": false
+            }
+          ],
+          "set": [],
+          "source": "crates.io API + GitHub API + raw manifests",
+          "status": "ok"
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.competitors",
+        "updated_at": "2026-12-26T21:06:15Z",
+        "ver": 1
+      },
+      "docs": {
+        "data": {
+          "by_kind": {},
+          "by_status": {},
+          "registered": 0,
+          "source": "front matter scan (doc-format v1)",
+          "status": "ok",
+          "unregistered": 7
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.docs",
+        "updated_at": "2026-12-26T21:06:15Z",
+        "ver": 1
+      },
+      "git": {
+        "data": {
+          "commits_90d": 16,
+          "contributors": 3,
+          "last_commit_age_days": 2,
+          "source": "git log/shortlog/tag",
+          "status": "ok",
+          "tags": 3
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.git",
+        "updated_at": "2026-12-26T21:06:15Z",
+        "ver": 1
+      },
+      "graph": {
+        "data": {
+          "deps_direct": 13,
+          "duplicate_crates": 6,
+          "duplicates": [
+            {
+              "crate": "getrandom",
+              "versions": 3
+            },
+            {
+              "crate": "r-efi",
+              "versions": 2
+            },
+            {
+              "crate": "rand",
+              "versions": 2
+            },
+            {
+              "crate": "rand_chacha",
+              "versions": 2
+            },
+            {
+              "crate": "rand_core",
+              "versions": 2
+            },
+            {
+              "crate": "syn",
+              "versions": 2
+            }
+          ],
+          "lock_packages": 205,
+          "source": "Cargo.lock",
+          "status": "ok"
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.graph",
+        "updated_at": "2026-12-26T21:06:15Z",
+        "ver": 1
+      },
+      "platform": {
+        "data": {
+          "async_runtime": "tokio/async",
+          "ci_os_runners": 0,
+          "crate_type": [
+            "lib"
+          ],
+          "edition": "2024",
+          "msrv": "1.85",
+          "no_std": false,
+          "source": "Cargo.toml + source scan + CI config",
+          "status": "ok",
+          "wasm_ci_tested": false
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.platform",
+        "updated_at": "2026-12-26T21:06:14Z",
+        "ver": 1
+      },
+      "security": {
+        "data": {
+          "advisories": [
+            {
+              "id": "RUSTSEC-2026-0387",
+              "package": "crypto-bigint",
+              "title": "Multiple timing variability issues in operations intended to be constant-time"
+            },
+            {
+              "id": "RUSTSEC-2026-0620",
+              "package": "curve25519-dalek",
+              "title": "Scalar Multiplication Arithmetic Bug in AVX-512 Backend"
+            },
+            {
+              "id": "RUSTSEC-2023-0071",
+              "package": "rsa",
+              "title": "Marvin Attack: potential key recovery through timing sidechannels"
+            },
+            {
+              "id": "RUSTSEC-2026-0649",
+              "package": "serde_json",
+              "title": "Deserializing RawValue from Map skips JSON validation"
+            },
+            {
+              "id": "RUSTSEC-2026-0650",
+              "package": "serde_json",
+              "title": "Parsing Value from untrusted input can overflow stack"
+            },
+            {
+              "id": "RUSTSEC-2026-0659",
+              "package": "serde_json",
+              "title": "Deserialization of `bool` in a map key can produce non-UTF-8 error message"
+            }
+          ],
+          "advisories_open": 6,
+          "source": "cargo audit (barbican)",
+          "status": "ok"
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.security",
+        "updated_at": "2026-12-26T21:06:14Z",
+        "ver": 1
+      },
+      "size": {
+        "data": {
+          "dir": "/home/wyatt/dev/src/github.com/WyattAu/barbican/target/release",
+          "status": "not-built"
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.size",
+        "updated_at": "2026-12-26T21:06:15Z",
+        "ver": 1
+      }
+    },
+    "history": {},
+    "metrics": [
+      {
+        "label": "measured",
+        "name": "cargo.version.published",
+        "source": "https://crates.io/crates/barbican",
+        "unit": "text",
+        "value": "0.2.4"
+      },
+      {
+        "label": "measured",
+        "name": "cargo.downloads",
+        "source": "https://crates.io/crates/barbican",
+        "unit": "count",
+        "value": 2157
+      },
+      {
+        "label": "measured",
+        "name": "workspace.crate_count",
+        "source": "cargo metadata",
+        "unit": "count",
+        "value": 1
+      },
+      {
+        "label": "measured",
+        "name": "ci.pass_rate.30d",
+        "source": "https://github.com/WyattAu/barbican/actions",
+        "unit": "ratio",
+        "value": 0.571
+      },
+      {
+        "label": "measured",
+        "name": "ci.runs_completed.30d",
+        "source": "https://github.com/WyattAu/barbican/actions",
+        "unit": "count",
+        "value": 42
+      },
+      {
+        "label": "measured",
+        "name": "security.advisories.open",
+        "source": "cargo audit",
+        "unit": "count",
+        "value": 6
+      }
+    ],
+    "repo": "barbican",
+    "repo_slug": "WyattAu/barbican"
+  },
+  "fmt": "estate.data",
+  "kind": "estate.metrics.snapshot",
+  "updated_at": "2026-12-26T21:06:15Z",
+  "ver": 1
+}
