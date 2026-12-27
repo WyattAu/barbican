@@ -20,7 +20,7 @@ thiserror = "2"
 tracing = "0.1"
 
 [dependencies.tokenkit]
-version = "1"
+version = "2"
 optional = true
 
 [[bench]]
