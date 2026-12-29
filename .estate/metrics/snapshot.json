@@ -1,7 +1,7 @@
 {
   "data": {
-    "collected_at": "2026-12-26T21:06:15Z",
-    "commit": "a4ec24f",
+    "collected_at": "2026-12-29T05:03:06Z",
+    "commit": "30ff611",
     "families": {
       "bench": {
         "data": {
@@ -11,14 +11,14 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.bench",
-        "updated_at": "2026-12-26T21:06:15Z",
+        "updated_at": "2026-12-29T05:03:03Z",
         "ver": 1
       },
       "cargo": {
         "data": {
           "crate": "barbican",
-          "downloads": 2157,
-          "downloads_recent": 2050,
+          "downloads": 2212,
+          "downloads_recent": 2103,
           "source": "https://crates.io/crates/barbican",
           "status": "ok",
           "version_local": "0.2.4",
@@ -27,26 +27,26 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.cargo",
-        "updated_at": "2026-12-26T21:06:10Z",
+        "updated_at": "2026-12-29T05:02:59Z",
         "ver": 1
       },
       "ci": {
         "data": {
           "last_failure": {
-            "at": "2026-12-25T07:37:11Z",
+            "at": "2026-12-27T13:13:19Z",
             "workflow": "CI"
           },
-          "pass_rate": 0.571,
+          "pass_rate": 0.582,
           "repo": "WyattAu/barbican",
-          "runs_completed": 42,
-          "runs_success": 24,
+          "runs_completed": 55,
+          "runs_success": 32,
           "source": "https://github.com/WyattAu/barbican/actions",
           "status": "ok",
           "window_days": 30
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.ci",
-        "updated_at": "2026-12-26T21:06:12Z",
+        "updated_at": "2026-12-29T05:03:01Z",
         "ver": 1
       },
       "code": {
@@ -63,7 +63,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.code",
-        "updated_at": "2026-12-26T21:06:14Z",
+        "updated_at": "2026-12-29T05:03:02Z",
         "ver": 1
       },
       "competitors": {
@@ -72,7 +72,7 @@
             {
               "crate": "barbican",
               "direct_deps": 7,
-              "downloads": 2157,
+              "downloads": 2212,
               "github": "WyattAu/barbican",
               "license": "MIT",
               "msrv": "n/a",
@@ -89,7 +89,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.competitors",
-        "updated_at": "2026-12-26T21:06:15Z",
+        "updated_at": "2026-12-29T05:03:03Z",
         "ver": 1
       },
       "docs": {
@@ -103,27 +103,27 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.docs",
-        "updated_at": "2026-12-26T21:06:15Z",
+        "updated_at": "2026-12-29T05:03:03Z",
         "ver": 1
       },
       "git": {
         "data": {
-          "commits_90d": 16,
+          "commits_90d": 21,
           "contributors": 3,
-          "last_commit_age_days": 2,
+          "last_commit_age_days": 1,
           "source": "git log/shortlog/tag",
           "status": "ok",
           "tags": 3
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.git",
-        "updated_at": "2026-12-26T21:06:15Z",
+        "updated_at": "2026-12-29T05:03:03Z",
         "ver": 1
       },
       "graph": {
         "data": {
           "deps_direct": 13,
-          "duplicate_crates": 6,
+          "duplicate_crates": 4,
           "duplicates": [
             {
               "crate": "getrandom",
@@ -131,14 +131,6 @@
             },
             {
               "crate": "r-efi",
-              "versions": 2
-            },
-            {
-              "crate": "rand",
-              "versions": 2
-            },
-            {
-              "crate": "rand_chacha",
               "versions": 2
             },
             {
@@ -150,13 +142,13 @@
               "versions": 2
             }
           ],
-          "lock_packages": 205,
+          "lock_packages": 168,
           "source": "Cargo.lock",
           "status": "ok"
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.graph",
-        "updated_at": "2026-12-26T21:06:15Z",
+        "updated_at": "2026-12-29T05:03:03Z",
         "ver": 1
       },
       "platform": {
@@ -175,50 +167,47 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.platform",
-        "updated_at": "2026-12-26T21:06:14Z",
+        "updated_at": "2026-12-29T05:03:02Z",
+        "ver": 1
+      },
+      "progress": {
+        "data": {
+          "files": 8,
+          "fixme": 0,
+          "hack": 0,
+          "lines": 858,
+          "open_issues": 4,
+          "source": "source scan (raw word counts incl. tests) + GitHub open issues+PRs",
+          "status": "ok",
+          "todo": 0
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.progress",
+        "updated_at": "2026-12-29T05:03:03Z",
+        "ver": 1
+      },
+      "secrets": {
+        "data": {
+          "findings": 0,
+          "source": "gitleaks detect over working tree",
+          "status": "ok",
+          "tool": "gitleaks"
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.secrets",
+        "updated_at": "2026-12-29T05:03:05Z",
         "ver": 1
       },
       "security": {
         "data": {
-          "advisories": [
-            {
-              "id": "RUSTSEC-2026-0387",
-              "package": "crypto-bigint",
-              "title": "Multiple timing variability issues in operations intended to be constant-time"
-            },
-            {
-              "id": "RUSTSEC-2026-0620",
-              "package": "curve25519-dalek",
-              "title": "Scalar Multiplication Arithmetic Bug in AVX-512 Backend"
-            },
-            {
-              "id": "RUSTSEC-2023-0071",
-              "package": "rsa",
-              "title": "Marvin Attack: potential key recovery through timing sidechannels"
-            },
-            {
-              "id": "RUSTSEC-2026-0649",
-              "package": "serde_json",
-              "title": "Deserializing RawValue from Map skips JSON validation"
-            },
-            {
-              "id": "RUSTSEC-2026-0650",
-              "package": "serde_json",
-              "title": "Parsing Value from untrusted input can overflow stack"
-            },
-            {
-              "id": "RUSTSEC-2026-0659",
-              "package": "serde_json",
-              "title": "Deserialization of `bool` in a map key can produce non-UTF-8 error message"
-            }
-          ],
-          "advisories_open": 6,
+          "advisories": [],
+          "advisories_open": 0,
           "source": "cargo audit (barbican)",
           "status": "ok"
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.security",
-        "updated_at": "2026-12-26T21:06:14Z",
+        "updated_at": "2026-12-29T05:03:02Z",
         "ver": 1
       },
       "size": {
@@ -228,11 +217,276 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.size",
-        "updated_at": "2026-12-26T21:06:15Z",
+        "updated_at": "2026-12-29T05:03:03Z",
         "ver": 1
       }
     },
-    "history": {},
+    "history": {
+      "cargo.downloads": [
+        {
+          "ts": "2026-12-26T20:13:04Z",
+          "value": 2157.0
+        },
+        {
+          "ts": "2026-12-27T05:03:56Z",
+          "value": 2159.0
+        },
+        {
+          "ts": "2026-12-27T06:04:32Z",
+          "value": 2159.0
+        },
+        {
+          "ts": "2026-12-27T13:07:51Z",
+          "value": 2171.0
+        },
+        {
+          "ts": "2026-12-28T05:03:18Z",
+          "value": 2171.0
+        }
+      ],
+      "ci.pass_rate.30d": [
+        {
+          "ts": "2026-12-26T20:13:04Z",
+          "value": 0.571
+        },
+        {
+          "ts": "2026-12-27T05:03:56Z",
+          "value": 0.568
+        },
+        {
+          "ts": "2026-12-27T06:04:32Z",
+          "value": 0.568
+        },
+        {
+          "ts": "2026-12-27T13:07:51Z",
+          "value": 0.571
+        },
+        {
+          "ts": "2026-12-28T05:03:18Z",
+          "value": 0.582
+        }
+      ],
+      "ci.runs_completed.30d": [
+        {
+          "ts": "2026-12-26T20:13:04Z",
+          "value": 42.0
+        },
+        {
+          "ts": "2026-12-27T05:03:56Z",
+          "value": 44.0
+        },
+        {
+          "ts": "2026-12-27T06:04:32Z",
+          "value": 44.0
+        },
+        {
+          "ts": "2026-12-27T13:07:51Z",
+          "value": 49.0
+        },
+        {
+          "ts": "2026-12-28T05:03:18Z",
+          "value": 55.0
+        }
+      ],
+      "code.files": [
+        {
+          "ts": "2026-12-27T06:04:32Z",
+          "value": 8.0
+        },
+        {
+          "ts": "2026-12-27T13:07:51Z",
+          "value": 8.0
+        },
+        {
+          "ts": "2026-12-28T05:03:18Z",
+          "value": 8.0
+        }
+      ],
+      "code.lines": [
+        {
+          "ts": "2026-12-27T06:04:32Z",
+          "value": 858.0
+        },
+        {
+          "ts": "2026-12-27T13:07:51Z",
+          "value": 858.0
+        },
+        {
+          "ts": "2026-12-28T05:03:18Z",
+          "value": 858.0
+        }
+      ],
+      "code.unsafe_blocks": [
+        {
+          "ts": "2026-12-27T06:04:32Z",
+          "value": 1.0
+        },
+        {
+          "ts": "2026-12-27T13:07:51Z",
+          "value": 1.0
+        },
+        {
+          "ts": "2026-12-28T05:03:18Z",
+          "value": 1.0
+        }
+      ],
+      "code.unwraps": [
+        {
+          "ts": "2026-12-27T06:04:32Z",
+          "value": 0.0
+        },
+        {
+          "ts": "2026-12-27T13:07:51Z",
+          "value": 0.0
+        },
+        {
+          "ts": "2026-12-28T05:03:18Z",
+          "value": 0.0
+        }
+      ],
+      "graph.deps_direct": [
+        {
+          "ts": "2026-12-27T06:04:32Z",
+          "value": 13.0
+        },
+        {
+          "ts": "2026-12-27T13:07:51Z",
+          "value": 13.0
+        },
+        {
+          "ts": "2026-12-28T05:03:18Z",
+          "value": 13.0
+        }
+      ],
+      "graph.duplicate_crates": [
+        {
+          "ts": "2026-12-27T06:04:32Z",
+          "value": 6.0
+        },
+        {
+          "ts": "2026-12-27T13:07:51Z",
+          "value": 6.0
+        },
+        {
+          "ts": "2026-12-28T05:03:18Z",
+          "value": 4.0
+        }
+      ],
+      "graph.lock_packages": [
+        {
+          "ts": "2026-12-27T06:04:32Z",
+          "value": 205.0
+        },
+        {
+          "ts": "2026-12-27T13:07:51Z",
+          "value": 205.0
+        },
+        {
+          "ts": "2026-12-28T05:03:18Z",
+          "value": 168.0
+        }
+      ],
+      "progress.fixme": [
+        {
+          "ts": "2026-12-27T06:04:32Z",
+          "value": 0.0
+        },
+        {
+          "ts": "2026-12-27T13:07:51Z",
+          "value": 0.0
+        },
+        {
+          "ts": "2026-12-28T05:03:18Z",
+          "value": 0.0
+        }
+      ],
+      "progress.open_issues": [
+        {
+          "ts": "2026-12-27T06:04:32Z",
+          "value": 4.0
+        },
+        {
+          "ts": "2026-12-27T13:07:51Z",
+          "value": 4.0
+        },
+        {
+          "ts": "2026-12-28T05:03:18Z",
+          "value": 4.0
+        }
+      ],
+      "progress.todo": [
+        {
+          "ts": "2026-12-27T06:04:32Z",
+          "value": 0.0
+        },
+        {
+          "ts": "2026-12-27T13:07:51Z",
+          "value": 0.0
+        },
+        {
+          "ts": "2026-12-28T05:03:18Z",
+          "value": 0.0
+        }
+      ],
+      "security.advisories.open": [
+        {
+          "ts": "2026-12-26T20:13:04Z",
+          "value": 6.0
+        },
+        {
+          "ts": "2026-12-27T05:03:56Z",
+          "value": 6.0
+        },
+        {
+          "ts": "2026-12-27T06:04:32Z",
+          "value": 3.0
+        },
+        {
+          "ts": "2026-12-27T13:07:51Z",
+          "value": 3.0
+        },
+        {
+          "ts": "2026-12-28T05:03:18Z",
+          "value": 0.0
+        }
+      ],
+      "security.secrets_found": [
+        {
+          "ts": "2026-12-27T06:04:32Z",
+          "value": 0.0
+        },
+        {
+          "ts": "2026-12-27T13:07:51Z",
+          "value": 0.0
+        },
+        {
+          "ts": "2026-12-28T05:03:18Z",
+          "value": 0.0
+        }
+      ],
+      "workspace.crate_count": [
+        {
+          "ts": "2026-12-26T20:13:04Z",
+          "value": 1.0
+        },
+        {
+          "ts": "2026-12-27T05:03:56Z",
+          "value": 1.0
+        },
+        {
+          "ts": "2026-12-27T06:04:32Z",
+          "value": 1.0
+        },
+        {
+          "ts": "2026-12-27T13:07:51Z",
+          "value": 1.0
+        },
+        {
+          "ts": "2026-12-28T05:03:18Z",
+          "value": 1.0
+        }
+      ]
+    },
     "metrics": [
       {
         "label": "measured",
@@ -246,7 +500,7 @@
         "name": "cargo.downloads",
         "source": "https://crates.io/crates/barbican",
         "unit": "count",
-        "value": 2157
+        "value": 2212
       },
       {
         "label": "measured",
@@ -260,21 +514,105 @@
         "name": "ci.pass_rate.30d",
         "source": "https://github.com/WyattAu/barbican/actions",
         "unit": "ratio",
-        "value": 0.571
+        "value": 0.582
       },
       {
         "label": "measured",
         "name": "ci.runs_completed.30d",
         "source": "https://github.com/WyattAu/barbican/actions",
         "unit": "count",
-        "value": 42
+        "value": 55
       },
       {
         "label": "measured",
         "name": "security.advisories.open",
         "source": "cargo audit",
         "unit": "count",
-        "value": 6
+        "value": 0
+      },
+      {
+        "label": "measured",
+        "name": "code.lines",
+        "source": "source scan + Cargo.toml",
+        "unit": "count",
+        "value": 858
+      },
+      {
+        "label": "measured",
+        "name": "code.files",
+        "source": "source scan + Cargo.toml",
+        "unit": "count",
+        "value": 8
+      },
+      {
+        "label": "measured",
+        "name": "code.unsafe_blocks",
+        "source": "source scan + Cargo.toml",
+        "unit": "count",
+        "value": 1
+      },
+      {
+        "label": "measured",
+        "name": "code.unwraps",
+        "source": "source scan + Cargo.toml",
+        "unit": "count",
+        "value": 0
+      },
+      {
+        "label": "measured",
+        "name": "code.msrv",
+        "source": "Cargo.toml",
+        "unit": "text",
+        "value": "1.85"
+      },
+      {
+        "label": "measured",
+        "name": "graph.lock_packages",
+        "source": "Cargo.lock",
+        "unit": "count",
+        "value": 168
+      },
+      {
+        "label": "measured",
+        "name": "graph.deps_direct",
+        "source": "Cargo.lock",
+        "unit": "count",
+        "value": 13
+      },
+      {
+        "label": "measured",
+        "name": "graph.duplicate_crates",
+        "source": "Cargo.lock",
+        "unit": "count",
+        "value": 4
+      },
+      {
+        "label": "measured",
+        "name": "progress.todo",
+        "source": "source scan (raw word counts incl. tests) + GitHub open issues+PRs",
+        "unit": "count",
+        "value": 0
+      },
+      {
+        "label": "measured",
+        "name": "progress.fixme",
+        "source": "source scan (raw word counts incl. tests) + GitHub open issues+PRs",
+        "unit": "count",
+        "value": 0
+      },
+      {
+        "label": "measured",
+        "name": "progress.open_issues",
+        "source": "GitHub open issues+PRs",
+        "unit": "count",
+        "value": 4
+      },
+      {
+        "label": "measured",
+        "name": "security.secrets_found",
+        "source": "gitleaks detect",
+        "unit": "count",
+        "value": 0
       }
     ],
     "repo": "barbican",
@@ -282,6 +620,6 @@
   },
   "fmt": "estate.data",
   "kind": "estate.metrics.snapshot",
-  "updated_at": "2026-12-26T21:06:15Z",
+  "updated_at": "2026-12-29T05:03:06Z",
   "ver": 1
 }
