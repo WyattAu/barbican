@@ -5,6 +5,15 @@ Changelog](https://keepachangelog.com/); versions follow [semver](https://semver
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-12-30
+
+### Changed
+
+- tokenkit 2.0.0 -> 3.0.0 (the chrono dual-run arm deleted upstream;
+  claims are jiff::Timestamp — the JWT wire form is unchanged). The
+  unmaintained chrono 0.4 dependency leaves the graph
+  (RUSTSEC-2026-0543).
+
 ## [0.2.1] - 2026-09-11
 
 ### Fixed
