@@ -13,22 +13,22 @@ Authentication and authorization middleware for Axum; extractors, role-based gua
 <td valign="top">
 <table>
 <tr><th>metric</th><th>value</th><th>Δ</th></tr>
-<tr><td>cargo.version.published</td><td>0.2.4</td><td></td></tr>
-<tr><td>downloads</td><td>2,274</td><td><sub>=</sub></td></tr>
+<tr><td>cargo.version.published</td><td>0.3.0</td><td></td></tr>
+<tr><td>downloads</td><td>2,378</td><td><sub>=</sub></td></tr>
 <tr><td>crate_count</td><td>1</td><td><sub>=</sub></td></tr>
-<tr><td>ci.pass_rate.30d</td><td>58.2 %</td><td><sub>↑</sub></td></tr>
+<tr><td>ci.pass_rate.30d</td><td>54.5 %</td><td><sub>↑</sub></td></tr>
 <tr><td>ci.runs_completed.30d</td><td>55</td><td><sub>↑</sub></td></tr>
 <tr><td>security.advisories.open</td><td>0</td><td><sub>↓</sub></td></tr>
 <tr><td>advisories vulns</td><td>0</td><td></td></tr>
-<tr><td>advisories warnings</td><td>1</td><td></td></tr>
+<tr><td>advisories warnings</td><td>0</td><td></td></tr>
 <tr><td>code.lines</td><td>858</td><td><sub>=</sub></td></tr>
 <tr><td>code.files</td><td>8</td><td><sub>=</sub></td></tr>
 <tr><td>code.unsafe_blocks</td><td>1</td><td><sub>=</sub></td></tr>
 <tr><td>code.unwraps</td><td>0</td><td><sub>=</sub></td></tr>
 <tr><td>code.msrv</td><td>1.85</td><td></td></tr>
-<tr><td>graph.lock_packages</td><td>168</td><td><sub>↓</sub></td></tr>
+<tr><td>graph.lock_packages</td><td>166</td><td><sub>↓</sub></td></tr>
 <tr><td>graph.deps_direct</td><td>13</td><td><sub>=</sub></td></tr>
-<tr><td>graph.duplicate_crates</td><td>4</td><td><sub>↓</sub></td></tr>
+<tr><td>graph.duplicate_crates</td><td>6</td><td><sub>↓</sub></td></tr>
 <tr><td>progress.todo</td><td>0</td><td><sub>=</sub></td></tr>
 <tr><td>progress.fixme</td><td>0</td><td><sub>=</sub></td></tr>
 <tr><td>progress.open_issues</td><td>4</td><td><sub>=</sub></td></tr>
@@ -51,7 +51,7 @@ Authentication and authorization middleware for Axum; extractors, role-based gua
 
 | Crate | Version | Downloads | Stars | Issues | MSRV | Deps | wasm | no_std |
 |---|---|---|---|---|---|---|---|---|
-| barbican | 0.2.4 | 2274 | 0 | 4 | n/a | 7 | false | false |
+| barbican | 0.3.0 | 2378 | 0 | 4 | n/a | 7 | false | false |
 </details>
 
 ```mermaid
@@ -76,7 +76,7 @@ xychart-beta
 
 | Crate | Version | Downloads | Stars | Issues | MSRV | Deps | wasm | no_std |
 |---|---|---|---|---|---|---|---|---|
-| barbican | 0.2.4 | 2274 | 0 | 4 | n/a | 7 | false | false |
+| barbican | 0.3.0 | 2378 | 0 | 4 | n/a | 7 | false | false |
 </details>
 <!-- estate-metrics managed: end -->
 
